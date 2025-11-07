@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ほしの迷宮 - プロトタイプ</title>
+    <script type="module" crossorigin src="/assets/index-tbdz_7oa.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-9gh8RY82.css">
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel canvas-panel">
+        <canvas id="gameCanvas" width="480" height="480"></canvas>
+        <div class="legend legend-inline">
+          <p>マークガイド</p>
+          <ul>
+            <li><span class="legend-start"></span> START：出発地点</li>
+            <li><span class="legend-goal"></span> GOAL：脱出口</li>
+            <li><span class="legend-patrol"></span> PATROL：巡回敵</li>
+            <li><span class="legend-chase"></span> CHASE：追跡敵</li>
+          </ul>
+        </div>
+        <div id="screenOverlay" class="screen-overlay"></div>
+      </section>
+      <aside class="panel info">
+        <h2>デバッグ情報</h2>
+        <ul>
+          <li>FPS: <span id="fpsCounter">0</span></li>
+          <li>位置: <span id="position">0, 0</span></li>
+          <li>迷路サイズ: <span id="mazeSize">15 × 15</span></li>
+          <li>ライフ: <span id="lives">3</span></li>
+          <li>スコア: <span id="score">0000</span></li>
+          <li>タイマー: <span id="timer">120.0</span></li>
+        </ul>
+      </aside>
+    </main>
+  </body>
+</html>
